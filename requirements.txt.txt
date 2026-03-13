@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+dash
+dash-bootstrap-components
+scikit-learn
+xgboost
+lightgbm
+duckdb
+jupyter
+ipykernel
